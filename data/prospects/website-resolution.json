@@ -1,0 +1,700 @@
+{
+  "fäm Properties": {
+    "website": "https://famproperties.com",
+    "final_url": "https://famproperties.com/",
+    "title": "Best Real Estate Company in Dubai – Buy or Invest in Property",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:28:28Z"
+  },
+  "haus & haus": {
+    "website": "https://www.hausandhaus.com",
+    "final_url": "https://www.hausandhaus.com/",
+    "title": "Real Estate Agents in Dubai | haus &amp; haus",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:28:30Z"
+  },
+  "White & Co Real Estate": {
+    "website": "https://whiteandcogroup.com",
+    "final_url": "https://whiteandcogroup.com/",
+    "title": "Real Estate Brokers in Dubai | White &amp; Co Real Estate",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:28:33Z"
+  },
+  "Allsopp & Allsopp": {
+    "website": "https://www.allsoppandallsopp.com",
+    "final_url": "https://www.allsoppandallsopp.com/",
+    "title": "Allsopp &amp; Allsopp: Award-Winning Dubai Real Estate Agency",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:28:35Z"
+  },
+  "Driven Properties": {
+    "website": "https://www.drivenproperties.com",
+    "final_url": "https://www.drivenproperties.com",
+    "title": "Best Real Estate Agency in Dubai, UAE - Driven Properties",
+    "status": "search_result_verified",
+    "method": "ddg_lite_search_result",
+    "resolved_at": "2026-12-26T15:33:49Z"
+  },
+  "Metropolitan Premium Properties": {
+    "website": "https://metropolitan.realestate",
+    "final_url": "https://metropolitan.realestate",
+    "title": "Dubai Real Estate Agency | 7,000+ Off-Plan & Ready Properties",
+    "status": "search_result_verified",
+    "method": "ddg_lite_search_result",
+    "resolved_at": "2026-12-26T15:33:49Z"
+  },
+  "Harbor Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://harbor.ae",
+    "resolved_at": "2026-12-26T15:28:56Z"
+  },
+  "Homes 4 Life Real Estate LLC": {
+    "website": "https://homes4life.ae",
+    "final_url": "https://homes4life.ae/",
+    "title": "Dubai Real Estate Agency | Homes 4 Life",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:28:58Z"
+  },
+  "Luxfolio Real Estate Brokers LLC": {
+    "website": "https://luxfoliorealestate.ae",
+    "final_url": "https://luxfoliorealestate.ae/",
+    "title": "Real Estate Agents in Dubai | Dubai Real Estate Brokers",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:01Z"
+  },
+  "McCone Properties": {
+    "website": "https://www.mcconeproperties.com",
+    "final_url": "https://www.mcconeproperties.com/",
+    "title": "McCone Properties · Real Estate Agents in Dubai, Family-run Since 2013",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:03Z"
+  },
+  "Huspy Dubai": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://www.huspy.com",
+    "resolved_at": "2026-12-26T15:29:04Z"
+  },
+  "Aeon & Trisl Real Estate Brokers": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:29:04Z"
+  },
+  "Tabani Real Estate LLC": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:29:04Z"
+  },
+  "Provident Real Estate": {
+    "website": "https://providentestate.com",
+    "final_url": "https://providentestate.com/",
+    "title": "Leading Real Estate Agency in Dubai, UAE | Provident Estate",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:07Z"
+  },
+  "Classic Properties Real Estate": {
+    "website": "https://classicproperties.ae",
+    "final_url": "https://classicproperties.ae/",
+    "title": "Classic Properties Dubai | Buy, Sell &amp; Rent Luxury Real Estate",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:09Z"
+  },
+  "AVENEW REAL ESTATE BROKER LLC": {
+    "website": "https://avenew.ae",
+    "final_url": "https://avenew.ae/",
+    "title": "Avenew Real Estate Dubai | Property Brokerage &amp; Off-Plan Sales | Avenew",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:12Z"
+  },
+  "On Plan Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:29:12Z"
+  },
+  "Dacha Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:29:12Z"
+  },
+  "Allegiance Real Estate": {
+    "website": "https://allegiance.ae",
+    "final_url": "https://www.aredxb.com/",
+    "title": "Allegiance Real Estate | Global Real Estate Investment Advisory",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:15Z"
+  },
+  "Union Square House Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:29:15Z"
+  },
+  "Betterhomes": {
+    "website": "https://www.bhomes.com/en",
+    "final_url": "https://www.bhomes.com/en",
+    "title": "Top Real Estate Agency & Brokerage in Dubai UAE - Betterhomes",
+    "status": "search_result_verified",
+    "method": "ddg_lite_search_result",
+    "resolved_at": "2026-12-26T15:33:49Z"
+  },
+  "AX Capital": {
+    "website": "https://axcapital.ae",
+    "final_url": "https://www.axcapital.ae:443/",
+    "title": "Real estate agency in Dubai, UAE | AX CAPITAL",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:21Z"
+  },
+  "Espace Real Estate": {
+    "website": "https://espace.ae",
+    "final_url": "https://www.espace.ae/",
+    "title": "Dubai Real Estate | Buy, Sell or Rent Property in Dubai",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:24Z"
+  },
+  "D&B Properties": {
+    "website": "https://dnbproperties.com",
+    "final_url": "https://dandbdubai.com/",
+    "title": "Real Estate Agency in Dubai | Real Estate Brokers | D&amp;B",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:28Z"
+  },
+  "Exclusive Links Real Estate Brokers": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:29:28Z"
+  },
+  "Xperience Realty": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:29:28Z"
+  },
+  "Engel & Völkers Dubai": {
+    "website": "https://www.engelvoelkers.com/en-ae/dubai",
+    "final_url": "https://www.engelvoelkers.com/ae/en/real-estate-agent/dubai/dubai",
+    "title": "Real Estate Agent Dubai | Engel &amp; Völkers",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:32Z"
+  },
+  "Knight Frank UAE": {
+    "website": "https://www.knightfrank.ae",
+    "final_url": "https://www.knightfrank.ae/",
+    "title": "Real Estate Agents in Dubai for Commercial &amp; Residential | Knight Frank UAE",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:34Z"
+  },
+  "Savills Dubai": {
+    "website": "https://www.savills.ae",
+    "final_url": "https://www.savills.ae/",
+    "title": "Savills United Arab Emirates | Commercial & Residential Real Estate",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:35Z"
+  },
+  "Bluechip Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:29:35Z"
+  },
+  "Profound Properties": {
+    "website": "https://profoundproperties.com",
+    "final_url": "https://www.profoundproperties.com/",
+    "title": "Profound Properties | Real Estate Agents in Dubai, UAE",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:38Z"
+  },
+  "Think Realty": {
+    "website": "https://thinkrealty.ae",
+    "final_url": "https://www.thinkrealty.ae/",
+    "title": "Trusted Real Estate Agency in Dubai",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:41Z"
+  },
+  "Unique Properties": {
+    "website": "https://uniqueproperties.ae",
+    "final_url": "https://uniqueproperties.ae/en/",
+    "title": "Home | Unique Properties | Dubai Real Estate Agency | Buy, Sell or Rent Dubai Property",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:44Z"
+  },
+  "Coldwell Banker UAE": {
+    "website": "https://coldwellbanker.ae",
+    "final_url": "https://coldwellbanker.ae/",
+    "title": "Coldwell Banker UAE | Buy, Sell or Rent Properties In UAE",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:47Z"
+  },
+  "Asyan Properties": {
+    "website": "https://asyanproperties.ae",
+    "final_url": "https://asyanproperties.ae/",
+    "title": "Asyan Properties Your investment, Our Expertise",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:48Z"
+  },
+  "Rcapital Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://rcapital.ae",
+    "resolved_at": "2026-12-26T15:29:56Z"
+  },
+  "Octa Properties": {
+    "website": "https://octaproperties.com",
+    "final_url": "https://www.octa.ae/",
+    "title": "OCTA | Branded Residences and Development in Dubai, UAE",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:29:59Z"
+  },
+  "OBG Real Estate Broker": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://obg.ae",
+    "resolved_at": "2026-12-26T15:30:01Z"
+  },
+  "H&S Real Estate": {
+    "website": "https://hsproperties.ae",
+    "final_url": "https://hsproperty.ae/",
+    "title": "H&amp;S Real Estate Dubai | Award-Winning Property Brokerage",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:05Z"
+  },
+  "Alarfeen Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:30:05Z"
+  },
+  "M R ONE PROPERTIES L.L.C": {
+    "website": "https://mroneproperties.com",
+    "final_url": "https://www.mroneproperties.com/",
+    "title": "M R One Properties | Dubai Luxury Real Estate — Villas, Apartments &amp; Off-Plan",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:08Z"
+  },
+  "Banke International Properties": {
+    "website": "https://banke.ae",
+    "final_url": "https://www.banke.ae/",
+    "title": "Real Estate Agency in UAE | Banke International Properties",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:11Z"
+  },
+  "K D K REAL ESTATE L.L.C": {
+    "website": "https://kdkrealestate.ae",
+    "final_url": "https://kdkrealestate.ae/",
+    "title": "KDK Realestate Dubai Luxury Properties",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:13Z"
+  },
+  "HIGHWAY REAL ESTATE": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:30:13Z"
+  },
+  "Xsite Real Estate Broker": {
+    "website": "https://xsite.ae",
+    "final_url": "https://xsite.ae/",
+    "title": "Real Estate Brokers in Dubai | Buy, Sell & Rent Property | XSITE",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:16Z"
+  },
+  "HOUSE & HEDGES REAL ESTATE": {
+    "website": "https://houseandhedges.ae",
+    "final_url": "https://houseandhedges.ae/",
+    "title": "House &amp; Hedges | Dubai Real Estate",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:31Z"
+  },
+  "Dream Oshan Properties": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://dreamoshanproperties.com",
+    "resolved_at": "2026-12-26T15:30:33Z"
+  },
+  "BENCO REAL ESTATE L.L.C": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:30:33Z"
+  },
+  "Wealth Key Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:30:33Z"
+  },
+  "Christie's International Real Estate Dubai": {
+    "website": "https://www.christiesrealestatedubai.com",
+    "final_url": "https://www.christiesrealestatedubai.com/",
+    "title": "Christie's International Real Estate Dubai - Luxury Property Agency",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:35Z"
+  },
+  "ARABIAN ACRES REAL ESTATE L.L.C": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:30:35Z"
+  },
+  "Alcenza Properties LLC": {
+    "website": "https://alcenza.com",
+    "final_url": "https://alcenza.ae/",
+    "title": "Real Estate in Dubai & UAE | Buy, Rent and Sale with Alcenza Properties",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:39Z"
+  },
+  "House Hunters Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://househuntersdubai.com",
+    "resolved_at": "2026-12-26T15:30:46Z"
+  },
+  "Desea Global Properties LLC": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://desea.ae",
+    "resolved_at": "2026-12-26T15:30:51Z"
+  },
+  "Cogent Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:30:51Z"
+  },
+  "EQUITY REAL ESTATES L.L.C": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:30:51Z"
+  },
+  "Strada": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:30:51Z"
+  },
+  "DDA Real Estate": {
+    "website": "https://ddarealestate.ae",
+    "final_url": "https://ddarealestate.ae/",
+    "title": "DDA Real Estate | Luxury Real Estate &amp; Off-Plan Properties Dubai",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:53Z"
+  },
+  "Paragon Properties": {
+    "website": "https://paragonproperties.ae",
+    "final_url": "https://www.paragonproperties.ae/",
+    "title": "Paragon Properties | Paragon Properties",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:56Z"
+  },
+  "Prosper Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:30:56Z"
+  },
+  "Gold Mark Real Estate": {
+    "website": "https://goldmark.ae",
+    "final_url": "https://www.goldmark.ae/",
+    "title": "Invest, Rent, Buy, or Sell Property in Dubai | Gold Mark Real Estate LLC",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:30:58Z"
+  },
+  "Brown & Ferguson": {
+    "website": "https://brownandferguson.com",
+    "final_url": "https://brownandferguson.com/",
+    "title": "Brown &amp; Ferguson &#x2d; Real Estate Brokers",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:31:01Z"
+  },
+  "Osus Properties": {
+    "website": "https://osusproperties.com",
+    "final_url": "https://osusproperties.com/",
+    "title": "OSUS Properties | UAE Real Estate",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:31:04Z"
+  },
+  "Maison Eight": {
+    "website": "https://maison8.ae",
+    "final_url": "https://maison8.ae/",
+    "title": "Maison VIII Real Estate",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:31:06Z"
+  },
+  "Vivid Living": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:31:06Z"
+  },
+  "YHU Properties": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://yhuproperties.com",
+    "resolved_at": "2026-12-26T15:31:09Z"
+  },
+  "House of Orange": {
+    "website": "https://houseoforange.ae",
+    "final_url": "https://www.houseoforange.ae/",
+    "title": "Real Estate Agency in Dubai | House Of Orange",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:31:13Z"
+  },
+  "BlackOak Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:31:13Z"
+  },
+  "XO Property": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://xoproperty.ae",
+    "resolved_at": "2026-12-26T15:31:17Z"
+  },
+  "Treo Homes": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:31:17Z"
+  },
+  "The Urban Nest": {
+    "website": "https://theurbannest.ae",
+    "final_url": "https://www.theurbannest.ae/",
+    "title": "The Urban Nest Real Estate Broker",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:31:20Z"
+  },
+  "LIVSTATE": {
+    "website": "https://livstate.com",
+    "final_url": "https://www.livstate.com/",
+    "title": "Livstate â Your Dubai real estate expert",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:31:23Z"
+  },
+  "Mavrix Luxury Properties": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:31:23Z"
+  },
+  "Apex Homes": {
+    "website": "https://apexhomes.ae",
+    "final_url": "https://apexhomes.ae/",
+    "title": "Premium Villa Renovation &amp; Fit-Out Dubai | Apex Homes",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:31:25Z"
+  },
+  "BlackBrick.": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:31:25Z"
+  },
+  "Casabella Luxury Real Estate": {
+    "website": "https://casabella.ae",
+    "final_url": "https://casabella.ae/",
+    "title": "Luxury Real Estate Company In Dubai | Expert Property Brokers | Casabella",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:31:27Z"
+  },
+  "HMJ Equity": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://hmjequity.com",
+    "resolved_at": "2026-12-26T15:31:35Z"
+  },
+  "Tier One": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:31:35Z"
+  },
+  "Primal Alliance": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://primalalliance.com",
+    "resolved_at": "2026-12-26T15:32:08Z"
+  },
+  "Seven Century Real Estate": {
+    "website": "https://sevencentury.com",
+    "final_url": "https://www.sevencentury.com/",
+    "title": "Real Estate Dubai | Buy, Sell or Rent Property in Dubai",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:32:12Z"
+  },
+  "EVOKE Luxury Living": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://evokeluxuryliving.com",
+    "resolved_at": "2026-12-26T15:32:15Z"
+  },
+  "LIV Squared Properties": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://livsquared.com",
+    "resolved_at": "2026-12-26T15:32:17Z"
+  },
+  "Rosenheim Luxury Properties": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:17Z"
+  },
+  "Apricity": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:17Z"
+  },
+  "Edwards & Towers": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:17Z"
+  },
+  "Agency Eight": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:17Z"
+  },
+  "Eleven & Co": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:17Z"
+  },
+  "Savoir Privé Properties": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:17Z"
+  },
+  "Nuvello Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:17Z"
+  },
+  "DG Capital": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://dgcapital.ae",
+    "resolved_at": "2026-12-26T15:32:25Z"
+  },
+  "Gi Properties": {
+    "website": "https://giproperties.ae",
+    "final_url": "https://giproperties.ae/en",
+    "title": "Gi Properties | Top Real Estate Agency In Dubai , UAE",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:32:28Z"
+  },
+  "Croswell": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "https://croswell.ae",
+    "resolved_at": "2026-12-26T15:32:31Z"
+  },
+  "ERE Homes": {
+    "website": "https://erehomes.ae",
+    "final_url": "https://erehomes.ae/",
+    "title": "Real Estate Agency in Dubai: Buy, Rent, Sell | ERE Homes",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:32:32Z"
+  },
+  "Nebo Skreb Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:32Z"
+  },
+  "Footprint Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:32Z"
+  },
+  "Davies Realty": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:32Z"
+  },
+  "Aston Premium Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:32Z"
+  },
+  "Daytona Properties": {
+    "website": "https://daytonaproperties.ae",
+    "final_url": "https://www.daytonaproperties.ae/",
+    "title": "Daytona | The Best Dubai Real Estate Agency To Buy, Rent Or Sell",
+    "status": 200,
+    "method": "reverified_strict",
+    "resolved_at": "2026-12-26T15:32:35Z"
+  },
+  "Faith Homes Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:35Z"
+  },
+  "TSR Real Estate": {
+    "website": "",
+    "method": "reverify_failed",
+    "previous": "",
+    "resolved_at": "2026-12-26T15:32:35Z"
+  }
+}

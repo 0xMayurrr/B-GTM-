@@ -1,0 +1,74 @@
+{
+  "version": "1.0",
+  "created": "2026-12-26",
+  "locked_by_human": true,
+  "description": "Initial internal operating settings. Not legal safe harbors or guaranteed deliverability thresholds. Applicable laws and platform rules must be enforced before activating campaigns.",
+  "scope": {
+    "market": "UAE",
+    "city": "Dubai",
+    "industry": "Real Estate",
+    "expansion_markets": ["Australia", "United Kingdom", "United States"],
+    "expansion_requires_human_approval": true
+  },
+  "limits": {
+    "daily_sending_limit": 20,
+    "min_icp_score": 80,
+    "max_emails_per_prospect": 3,
+    "max_follow_ups": 2,
+    "follow_up_days": [4, 9],
+    "max_contacts_per_company": 1
+  },
+  "required_checks": {
+    "verified_business_contact": true,
+    "source_evidence": true,
+    "suppression_check": true,
+    "contact_eligibility_check": true,
+    "email_verification": true,
+    "campaign_approval": true
+  },
+  "permissions": {
+    "ai_may_launch_campaigns": false,
+    "ai_may_approve_audience": false,
+    "ai_may_approve_message_templates": false,
+    "ai_may_authorize_sending_account": false,
+    "ai_may_modify_sending_limits": false,
+    "ai_may_change_package_prices": false,
+    "ai_may_expand_market": false,
+    "ai_may_contact_suppressed": false,
+    "ai_may_send_without_approval": false
+  },
+  "approval": {
+    "record_required": true,
+    "signature_algorithm": "HMAC-SHA256",
+    "signing_key_env": "APPROVAL_SIGNING_KEY",
+    "default_expiry_days": 14,
+    "required_fields": [
+      "campaign_id",
+      "campaign_name",
+      "market",
+      "industry",
+      "approved_audience",
+      "approved_email_templates",
+      "approved_sending_account",
+      "daily_sending_limit",
+      "follow_up_limits",
+      "approval_identity",
+      "approval_timestamp",
+      "expiry_date",
+      "compliance_review_status"
+    ]
+  },
+  "compliance": {
+    "stop_all_channels_on_reply": true,
+    "stop_all_channels_on_opt_out": true,
+    "honor_suppression_immediately": true,
+    "require_plain_text_opt_out_and_postal_address": true,
+    "turn_off_open_and_click_tracking": true,
+    "email_verification_before_send": true,
+    "bounce_rate_stop_threshold_percent": 2,
+    "complaint_stop_threshold": 1,
+    "stop_on_auth_failures": true,
+    "notes": "Respect UAE PDPL and applicable recipient-country marketing regulations, privacy rules, and platform terms. Publicly available contact information does not automatically authorize unsolicited marketing."
+  },
+  "notes": "Protected file. AI may not modify this file, its limits, or its permissions. Only a human may change policy."
+}

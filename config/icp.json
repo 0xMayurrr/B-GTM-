@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-26",
+  "market": "UAE - Dubai",
+  "industry": "Real Estate",
+  "target_business_types": [
+    "Real estate agencies",
+    "Boutique property brokerages",
+    "Independent real estate firms",
+    "Luxury property agencies",
+    "Property management companies"
+  ],
+  "scoring": {
+    "total_max": 100,
+    "outreach_threshold": 80,
+    "criteria": {
+      "industry_fit": {
+        "max": 25,
+        "description": "Fit with Dubai real-estate target segments",
+        "evidence_required": "Business type, Dubai location, operating status"
+      },
+      "website_improvement_opportunity": {
+        "max": 20,
+        "description": "Observable website/mobile/SEO/conversion gaps",
+        "evidence_required": "Audit observations with source URL"
+      },
+      "social_media_opportunity": {
+        "max": 20,
+        "description": "Observable social media/short-form video gaps",
+        "evidence_required": "Public social links / observed presence"
+      },
+      "business_activity": {
+        "max": 15,
+        "description": "Verified active business operation",
+        "evidence_required": "Live site, listings, reviews, recent content, team/office"
+      },
+      "verified_contact_availability": {
+        "max": 10,
+        "description": "Public business contact with source",
+        "evidence_required": "Published business email/phone/form with source URL"
+      },
+      "buying_signals": {
+        "max": 10,
+        "description": "Evidence tied to the pain ONEBOX solves",
+        "evidence_required": "Specific signal with source URL and date"
+      }
+    },
+    "confidence_levels": {
+      "high": "Confirmed by at least two independent sources or official business page",
+      "medium": "One credible source plus consistent search evidence",
+      "low": "Incomplete or ambiguous evidence"
+    }
+  },
+  "qualification_requirements": {
+    "verified_business_contact": true,
+    "source_evidence": true,
+    "suppression_check": true,
+    "contact_eligibility_check": true,
+    "email_verification": true,
+    "campaign_approval": true
+  },
+  "disqualifiers": [
+    "Not in Dubai / not a real-estate business in target segments",
+    "No verifiable operating presence",
+    "Suppressed or opted-out contact",
+    "Illegal/unethical business",
+    "Enterprise/procurement-only organisation out of ONEBOX package range",
+    "Existing BUILDICY/ONEBOX client"
+  ],
+  "notes": "Scores are only one input. Outreach also requires every qualification requirement and a valid human-approved campaign record. Do not inflate scores; mark insufficient evidence conservatively."
+}

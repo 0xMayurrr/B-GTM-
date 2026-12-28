@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ONEBOX GTM — BUILDICY</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div id="login-screen" class="login-screen hidden">
+    <form id="login-form" class="login-card">
+      <div class="login-brand">ONEBOX <span>GTM</span></div>
+      <p class="muted">BUILDICY client acquisition console</p>
+      <label for="login-password">Admin password</label>
+      <input id="login-password" type="password" autocomplete="current-password" required>
+      <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+      <p id="login-error" class="error-text"></p>
+    </form>
+  </div>
+
+  <div id="app" class="shell hidden">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">OB</div>
+        <div><strong>ONEBOX GTM</strong><small>BUILDICY</small></div>
+      </div>
+      <nav class="nav">
+        <button class="nav-item active" data-view="dashboard">Dashboard</button>
+        <button class="nav-item" data-view="workflow">Workflow</button>
+        <button class="nav-item" data-view="agents">AI Agents</button>
+        <button class="nav-item" data-view="campaigns">Campaigns</button>
+        <button class="nav-item" data-view="leads">Leads</button>
+        <button class="nav-item" data-view="settings">Settings</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div id="sidebar-mode" class="mode-pill">MOCK MODE</div>
+        <button id="emergency-btn" class="btn btn-danger btn-block">EMERGENCY STOP</button>
+        <button id="clear-stop-btn" class="btn btn-ghost btn-block hidden">Clear emergency stop</button>
+        <button id="logout-btn" class="btn btn-ghost btn-block">Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="view-title">Dashboard</h1>
+          <p id="view-subtitle" class="muted">Real database metrics · no fabricated data</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="small muted"><span class="live-dot"></span>Auto-refresh live</span>
+          <span id="mode-badge" class="mode-pill">REAL DATA · NO SEND</span>
+          <span id="worker-status" class="muted small"></span>
+          <button id="refresh-btn" class="btn btn-secondary">Refresh</button>
+        </div>
+      </header>
+
+      <div id="banner" class="banner hidden"></div>
+
+      <section id="view-dashboard" class="view">
+        <div class="panel" id="mission-panel">
+          <div class="panel-head-row">
+            <div>
+              <h2>5-Paid-Client Mission Tracker</h2>
+              <p id="mission-subtitle" class="muted small">Real closed clients &amp; collected revenue across all businesses</p>
+            </div>
+            <span id="mission-badge" class="badge blue">0 / 5 Paid Clients</span>
+          </div>
+          <div id="mission-progress-bar" style="height:10px;background:#e5e7eb;border-radius:999px;overflow:hidden;margin-bottom:14px;">
+            <div id="mission-progress-fill" style="height:100%;width:0%;background:var(--success);transition:width .3s;"></div>
+          </div>
+          <div id="mission-body" class="small"></div>
+        </div>
+        <div id="metrics-grid" class="metrics-grid"></div>
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-head"><h2>Pipeline breakdown</h2></div>
+            <div id="pipeline-chart" class="chart"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h2>Queue &amp; safety</h2></div>
+            <div id="queue-box" class="queue-box"></div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Recent campaign activity</h2></div>
+          <div id="activity-list" class="activity-list"></div>
+        </div>
+      </section>
+
+      <section id="view-workflow" class="view hidden">
+        <div class="panel">
+          <div class="panel-head-row">
+            <div>
+              <h2>Live AI Agent Workflow</h2>
+              <p id="workflow-subtitle" class="muted small">Real-time status, active jobs &amp; failures across all 7 agents</p>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center;">
+              <button type="button" id="check-replies-btn" class="btn btn-secondary btn-sm">Check inbox replies</button>
+              <select id="workflow-campaign" style="padding:7px 10px;border:1px solid var(--border);border-radius:6px;font-size:13px;">
+                <option value="">All campaigns</option>
+              </select>
+            </div>
+          </div>
+          <div id="workflow-flow" class="workflow-flow"></div>
+        </div>
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-head"><h2>Failures &amp; skipped jobs</h2></div>
+            <div id="workflow-failures" class="small"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h2>Recent worker jobs</h2></div>
+            <div id="workflow-jobs" class="table-wrap small"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-agents" class="view hidden">
+        <div class="panel" id="model-pool-panel">
+          <div class="panel-head-row">
+            <div>
+              <h2>AI Agents &amp; OpenCode Free Model Pool</h2>
+              <p id="model-pool-summary" class="muted small">Free-only allowlist · zero paid models · no credentials exposed</p>
+            </div>
+            <button type="button" id="save-model-pool-btn" class="btn btn-primary btn-sm">Save assignments</button>
+          </div>
+          <div class="grid-2">
+            <div>
+              <h3>Agent model assignments</h3>
+              <div id="agent-model-list" class="small"></div>
+            </div>
+            <div>
+              <h3>Available free models &amp; telemetry</h3>
+              <div id="model-pool-table" class="table-wrap"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-campaigns" class="view hidden">
+        <div class="panel-head-row">
+          <div><h2>Campaigns</h2><p class="muted small">Editable configurations saved persistently</p></div>
+          <button id="new-campaign-btn" class="btn btn-primary">New campaign</button>
+        </div>
+        <div id="campaigns-list" class="panel"></div>
+        <div id="campaign-editor" class="panel editor hidden">
+          <h3 id="editor-title">Campaign</h3>
+          <div class="detail-block" style="margin-bottom:14px;background:#f9fafb;">
+            <strong class="small">Auto-build ICP from any business website URL</strong>
+            <div class="inline-form" style="margin-top:6px;margin-bottom:4px;">
+              <input id="icp-url-input" type="url" placeholder="https://buildicy.com or any business website">
+              <button type="button" id="icp-generate-btn" class="btn btn-secondary btn-sm">Generate ICP</button>
+            </div>
+            <div id="icp-url-status" class="small muted">Scrapes public site metadata &amp; runs OpenCode AI agent to build target audience, personas, pain points &amp; packages.</div>
+            <div id="icp-preview-card" class="hidden" style="margin-top:10px;padding:12px;background:#fff;border:1px solid #e5e7eb;border-radius:8px;font-size:13px;"></div>
+          </div>
+          <form id="campaign-form" class="form-grid">
+            <label>Campaign ID <input name="id" required pattern="[a-zA-Z0-9_\-]+"></label>
+            <label>Name <input name="name" required></label>
+            <label>Region preset
+              <select id="region-preset">
+                <option value="">— Choose a region —</option>
+                <option value="Dubai, UAE|UAE|Dubai">Dubai, UAE</option>
+                <option value="Abu Dhabi, UAE|UAE|Abu Dhabi">Abu Dhabi, UAE</option>
+                <option value="Sharjah, UAE|UAE|Sharjah">Sharjah, UAE</option>
+                <option value="London, UK|United Kingdom|London">London, UK</option>
+                <option value="Sydney, Australia|Australia|Sydney">Sydney, Australia</option>
+                <option value="New York, US|United States|New York">New York, US</option>
+                <option value="Singapore|Singapore|Singapore">Singapore</option>
+                <option value="Toronto, Canada|Canada|Toronto">Toronto, Canada</option>
+                <option value="Chennai, India|India|Chennai">Chennai, India</option>
+                <option value="Bengaluru, India|India|Bengaluru">Bengaluru, India</option>
+                <option value="Mumbai, India|India|Mumbai">Mumbai, India</option>
+                <option value="Delhi, India|India|Delhi">Delhi, India</option>
+                <option value="Hyderabad, India|India|Hyderabad">Hyderabad, India</option>
+              </select>
+            </label>
+            <label>Region <input name="region" required></label>
+            <label>Country <input name="country" required></label>
+            <label>City <input name="city" required></label>
+            <label>Offer / package <select name="package" id="package-select"></select></label>
+            <label>Daily sending limit <input name="daily_limit" type="number" min="1" max="20" required></label>
+            <label>Target leads to discover <input name="target_leads" type="number" min="1" max="100" value="50"></label>
+            <label style="flex-direction:row;align-items:center;gap:8px;padding-top:18px;">
+              <input name="include_no_website" type="checkbox" style="width:auto;">
+              Include businesses without website (great for website dev!)
+            </label>
+            <label class="span-2">Lawful basis for contact <input name="consent_basis" placeholder="Human-confirmed lawful basis (required for live)"></label>
+            <label>Product / business name <input name="business_name" placeholder="e.g. BUILDICY, VibeStay, Client Brand"></label>
+            <label>Product / business URL <input name="business_url" placeholder="https://example.com"></label>
+            <label class="span-2">Target niches (one per line) <textarea name="niches" rows="3"></textarea></label>
+            <details class="span-2" style="border:1px solid #e5e7eb;border-radius:6px;padding:8px 12px;background:#f9fafb;">
+              <summary class="small muted" style="cursor:pointer;font-weight:600;">Advanced: edit raw JSON (ICP criteria, packages &amp; approved templates)</summary>
+              <div class="form-grid" style="margin-top:10px;">
+                <label class="span-2">Product packages / pricing (JSON) <textarea name="custom_packages" rows="4">[]</textarea></label>
+                <label class="span-2">Ideal customer criteria (JSON) <textarea name="icp_criteria" rows="4">{}</textarea></label>
+                <label class="span-2">Approved email templates (JSON array) <textarea name="approved_templates" rows="4">[]</textarea></label>
+              </div>
+            </details>
+            <div class="span-2 form-actions">
+              <button type="submit" class="btn btn-primary">Save campaign</button>
+              <button type="button" id="cancel-editor" class="btn btn-secondary">Cancel</button>
+            </div>
+          </form>
+          <p id="campaign-form-error" class="error-text"></p>
+        </div>
+      </section>
+
+      <section id="view-leads" class="view hidden">
+        <div id="lead-campaign-tabs" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;"></div>
+        <div class="panel filters">
+          <input id="lead-q" type="search" placeholder="Search company, website, city, email">
+          <select id="lead-campaign"></select>
+          <select id="lead-stage"><option value="">All stages</option></select>
+          <input id="lead-min-score" type="number" min="0" max="100" placeholder="Min ICP score">
+          <button id="lead-search-btn" class="btn btn-primary">Filter</button>
+          <button id="lead-reset-btn" type="button" class="btn btn-secondary">Reset</button>
+          <input id="csv-file-input" type="file" accept=".csv" class="hidden">
+          <button id="csv-import-btn" type="button" class="btn btn-secondary">Import CSV</button>
+          <button id="export-xlsx-btn" type="button" class="btn btn-primary">Export Excel</button>
+        </div>
+        <div class="panel table-wrap">
+          <table class="table">
+            <thead><tr>
+              <th>Business</th><th>Location</th><th>Industry</th><th>Public contact</th>
+              <th>ICP</th><th>Audit</th><th>Outreach</th><th>Reply</th><th>Last contact</th><th></th>
+            </tr></thead>
+            <tbody id="leads-body"></tbody>
+          </table>
+          <div id="leads-pagination" class="pagination"></div>
+        </div>
+        <div id="lead-detail" class="panel editor hidden"></div>
+      </section>
+
+      <section id="view-settings" class="view hidden">
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-head"><h2>Integration connection status</h2></div>
+            <div id="integrations-list"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h2>Required credentials</h2></div>
+            <div id="credentials-box"></div>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-head"><h2>Runtime configuration</h2></div>
+            <form id="settings-form" class="form-grid">
+              <label>Execution mode
+                <select name="mode"><option value="mock">Mock (no sending)</option><option value="live">Live (requires approvals &amp; credentials)</option></select>
+              </label>
+              <label>AI provider
+                <select name="ai_provider"><option value="opencode">OpenCode Free Pool (9 models)</option><option value="none">None (deterministic only)</option><option value="openai-compatible">OpenAI-compatible</option><option value="gemini">Gemini</option></select>
+              </label>
+              <label>AI model <input name="ai_model" placeholder="e.g. gpt-4o-mini or gemini-2.0-flash"></label>
+              <label>AI base URL <input name="ai_base_url" placeholder="https://api.openai.com/v1"></label>
+              <label>Discovery max results <input name="discovery_max_results" type="number" min="1" max="60"></label>
+              <label>Sender identity <input name="sender_identity"></label>
+              <label class="span-2">Postal address for compliance footer <input name="postal_address" placeholder="[POSTAL ADDRESS]"></label>
+              <div class="span-2 form-actions"><button type="submit" class="btn btn-primary">Save settings</button></div>
+            </form>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h2>Locked policy &amp; suppression</h2></div>
+            <div id="policy-box"></div>
+            <h3>Suppression list</h3>
+            <form id="suppression-form" class="inline-form">
+              <input name="email_or_domain" placeholder="email or domain" required>
+              <input name="reason" placeholder="reason" value="manual">
+              <button type="submit" class="btn btn-secondary">Add</button>
+            </form>
+            <div id="suppression-list" class="small"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

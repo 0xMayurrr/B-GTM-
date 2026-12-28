@@ -1,0 +1,73 @@
+{
+  "brand": "ONEBOX",
+  "company": "BUILDICY",
+  "currency": "USD",
+  "pricing_locked": true,
+  "pricing_confirmed_date": "2026-12-26",
+  "pricing_source": "BUILDICY master project setup & execution instructions",
+  "packages": {
+    "Starter": {
+      "setup_usd": 399,
+      "monthly_usd": 149,
+      "inclusions_status": "unconfirmed",
+      "inclusions": null
+    },
+    "Growth": {
+      "setup_usd": 699,
+      "monthly_usd": 199,
+      "inclusions_status": "unconfirmed",
+      "inclusions": null
+    },
+    "Pro": {
+      "setup_usd": 1999,
+      "monthly_usd": 299,
+      "inclusions_status": "unconfirmed",
+      "inclusions": null
+    }
+  },
+  "confirmed_services": [
+    "Website development",
+    "Social media management",
+    "Short-form video and reels",
+    "SEO",
+    "Digital presence management",
+    "Related digital growth services"
+  ],
+  "unconfirmed_items": [
+    {
+      "item": "Exact deliverables/inclusions per package (Starter/Growth/Pro)",
+      "status": "not defined in brief",
+      "action": "flag for clarification before commercial proposals"
+    },
+    {
+      "item": "Whether AI automation / WhatsApp chatbots are part of ONEBOX packages",
+      "status": "present in legacy docs, not in master brief",
+      "action": "do not promise until confirmed"
+    },
+    {
+      "item": "Sender identity and postal address for compliance footers",
+      "status": "postal address not provided",
+      "action": "placeholder [POSTAL ADDRESS] until confirmed"
+    },
+    {
+      "item": "Case studies, testimonials, client results, guarantees",
+      "status": "none verified",
+      "action": "never invent"
+    }
+  ],
+  "verified_proof": {
+    "source": "portfolio.buildicy.com (as recorded in .agents/product-marketing.md)",
+    "live_client_sites": [
+      "KindredWear",
+      "RS Technologies",
+      "VibeStay",
+      "K Ramen",
+      "Ghost Noodle",
+      "Dharani Dates"
+    ],
+    "client_reels_count": 7,
+    "managed_instagram_pages_count": 4,
+    "public_revenue_or_lead_metrics": null
+  },
+  "notes": "AI may not modify prices. Do not invent package inclusions, deliverables, guarantees, case studies, or results."
+}

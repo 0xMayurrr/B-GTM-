@@ -1,0 +1,22 @@
+{
+  "campaign_id": "mission-001",
+  "campaign_name": "Dubai Real Estate — Mission 001 (Wave 1)",
+  "market": "UAE",
+  "industry": "Real Estate",
+  "approved_audience": [],
+  "approved_audience_notes": "List approved prospect IDs or reference data/prospects/shortlist-top25.csv. Human must review evidence and ICP scores first.",
+  "approved_email_templates": [],
+  "approved_sending_account": "",
+  "approved_instantly_campaign_id": "",
+  "daily_sending_limit": 20,
+  "follow_up_limits": {
+    "max_emails_per_prospect": 3,
+    "max_follow_ups": 2,
+    "follow_up_days": [4, 9]
+  },
+  "approval_identity": "",
+  "approval_timestamp": "",
+  "expiry_date": "",
+  "compliance_review_status": "PENDING",
+  "notes": "HUMAN ONLY. Fill every field, verify compliance and deliverability readiness, then sign with scripts/approval_controller.py --sign using the human-held APPROVAL_SIGNING_KEY. AI agents must never sign or modify this record. AI also must not modify config/campaign-policy.json, config/packages.json, config/icp.json, or campaigns/approved/**."
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-26T14:44:48Z",
+  "files": {
+    "config/campaign-policy.json": {
+      "sha256": "c865f61f637879edc08613fc2c5584911f420352226090255cca975bffc6f7dc",
+      "locked": true
+    },
+    "config/packages.json": {
+      "sha256": "71c67bf29a87f4def993f8d9e14bb95a4e71d99d24d5bcca5677c707c07939e2",
+      "locked": true
+    },
+    "config/icp.json": {
+      "sha256": "1682a4b7b03df2e53e02387e6ff615867beddd2042406e75904a3c5adee860d1",
+      "locked": true
+    }
+  }
+}

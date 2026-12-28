@@ -1,0 +1,33 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+*.key
+*.pem
+service_account*.json
+client_secret*.json
+token*.json
+data/.session-secret
+data/admin-bootstrap.txt
+
+# Runtime database
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local scratch
+tmp/
+*.tmp
